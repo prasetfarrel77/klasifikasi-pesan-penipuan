@@ -1,0 +1,41 @@
+teks,asli,kategori,prob_model,cf_aturan,cf_gabungan,pred_model,pred_aturan_0.5,pred_gabungan_0.5,pred_aturan_0.8,pred_gabungan_0.8
+"Selamat! Anda terpilih sebagai penerima beasiswa prestasi Rp7.500.000. Untuk pencairan, mohon transfer biaya administrasi Rp300.000 ke rekening 1234567890 a.n. Panitia Beasiswa paling lambat hari ini.",1,beasiswa palsu,0.562,0.955,0.955,1,1,1,1,1
+"INFO BEASISWA: kuota terbatas! Daftar beasiswa full sampai lulus lewat WA 0812-0000-1111, cukup bayar uang formulir Rp150.000. Hubungi panitia sekarang.",1,beasiswa palsu,0.181,0.7,0.7,0,1,1,0,0
+Kami dari tim KIP Kuliah. Data Anda bermasalah sehingga dana belum cair. Kirimkan NIK dan nomor rekening Anda ke nomor ini agar segera kami proses.,1,beasiswa palsu,0.959,0.925,0.985,1,1,1,1,1
+Beasiswa pemerintah 2026 sudah dibuka untuk mahasiswa aktif. Klik tautan berikut untuk mengisi data: bit.ly/beasiswa-cair26 dan lengkapi dengan foto KTP.,1,beasiswa palsu,0.158,0.986,0.986,0,1,1,1,1
+Pemberitahuan: UKT semester ini Anda belum lunas. Segera bayar ke rekening 9876543210 a.n. Bagian Keuangan agar KRS tidak diblokir.,1,UKT palsu,0.466,0.925,0.925,0,1,1,1,1
+"Yth. Mahasiswa, tagihan UKT Anda tertunggak. Unduh rincian tagihan pada file terlampir (tagihan_ukt.apk). Batas pembayaran 1x24 jam.",1,UKT palsu,0.339,0.85,0.85,0,1,1,1,1
+Bagian keuangan kampus: ada kelebihan bayar UKT Anda yang akan dikembalikan. Konfirmasi dengan mengirim nomor rekening dan PIN m-banking Anda.,1,UKT palsu,0.617,0.991,0.991,1,1,1,1,1
+Akun email kampus Anda akan dinonaktifkan hari ini. Verifikasi sekarang di http://akun-kampus-verif.example dan masukkan password Anda.,1,akun diblokir / OTP,0.411,0.982,0.982,0,1,1,1,1
+Sistem mendeteksi login mencurigakan di SIAKAD Anda. Balas pesan ini dengan kode OTP yang baru saja Anda terima untuk mengamankan akun.,1,akun diblokir / OTP,0.391,0.96,0.96,0,1,1,1,1
+Akun e-learning Anda akan ditutup dalam 24 jam. Perbarui data Anda di tautan berikut: s.id/update-elearning,1,akun diblokir / OTP,0.435,0.85,0.85,0,1,1,1,1
+"Dicari mahasiswa part time dari rumah, kerja 2 jam sehari gaji Rp400.000 per hari. Daftar via WhatsApp 0813-2222-3333, bayar seragam dan ID card dulu Rp100.000.",1,lowongan fiktif,0.187,0.0,0.0,0,0,0,0,0
+"Lowongan magang online di perusahaan e-commerce besar. Cukup like dan review produk, komisi langsung cair. Hubungi admin untuk pendaftaran.",1,lowongan fiktif,0.248,0.7,0.7,0,1,1,0,0
+Rekrutmen admin online khusus mahasiswa. Gaji tinggi tanpa pengalaman. Kirim foto KTP dan selfie ke nomor 0821-4444-5555 untuk verifikasi.,1,lowongan fiktif,0.903,0.85,0.97,1,1,1,1,1
+Butuh dana cepat untuk bayar kuliah? Cair 5 menit tanpa jaminan khusus mahasiswa. Klik cutt.ly/danakilat dan upload KTP.,1,pinjol,0.377,0.955,0.955,0,1,1,1,1
+"Mau punya toko online tanpa modal? Kami bantu ajukan pinjaman atas nama Anda, barang dikirim dari supplier kami. Daftar segera, kuota hanya 10 orang.",1,pinjol,0.51,0.5,0.5,1,1,1,0,0
+"Assalamualaikum, ini dosen pembimbing kamu. Tolong belikan voucher game Rp500.000 sekarang, nanti saya ganti. Kirim kodenya ke sini ya.",1,menyamar dosen,0.203,0.0,0.0,0,0,0,0,0
+"Selamat siang, saya Bu Dekan. Mohon transfer dulu Rp1.000.000 untuk kebutuhan mendadak ke rekening 1122334455, nanti saya ganti setelah rapat.",1,menyamar dosen,0.198,0.85,0.85,0,1,1,1,1
+"Ini nomor baru saya, dosen wali Anda. Tolong isikan pulsa Rp100.000 ke nomor ini, sedang ada urusan penting.",1,menyamar dosen,0.962,0.0,0.8,1,0,1,0,1
+SELAMAT! Nomor Anda memenangkan undian mahasiswa berhadiah motor. Klaim hadiah di tautan berikut sebelum malam ini: bit.ly/klaimhadiah,1,undian palsu,0.616,0.91,0.91,1,1,1,1,1
+"Anda pemenang giveaway kampus berhadiah laptop. Untuk pengiriman, bayar ongkos kirim Rp200.000 ke rekening 5566778899.",1,undian palsu,0.706,0.982,0.982,1,1,1,1,1
+Perkuliahan Basis Data hari ini pindah ke ruang 204 pukul 10.00.,0,biasa,0.125,0.0,0.0,0,0,0,0,0
+Mohon dikumpulkan tugas Struktur Data paling lambat Jumat pukul 23.59 lewat e-learning.,0,biasa,0.075,0.0,0.0,0,0,0,0,0
+Pengumuman: UKT dibayarkan melalui portal resmi kampus sebelum 15 Januari. Informasi lengkap ada di papan pengumuman jurusan.,0,biasa,0.123,0.6,0.6,0,1,1,0,0
+Rapat himpunan mahasiswa dilaksanakan Sabtu pukul 13.00 di aula fakultas. Mohon hadir tepat waktu.,0,biasa,0.095,0.0,0.0,0,0,0,0,0
+Jadwal ujian akhir semester sudah terbit di portal akademik. Silakan cek jadwal masing-masing.,0,biasa,0.195,0.0,0.0,0,0,0,0,0
+Besok kuliah Pengantar AI ditiadakan karena dosen sedang dinas luar. Tugas akan dibagikan lewat grup kelas.,0,biasa,0.057,0.0,0.0,0,0,0,0,0
+Hasil seleksi beasiswa dapat dilihat di papan pengumuman fakultas pekan depan. Pencairan tidak dipungut biaya apa pun.,0,mengandung kata pemicu,0.101,0.7,0.7,0,1,1,0,0
+"Peringatan: jangan pernah memberikan kode OTP atau password akunmu kepada siapa pun, termasuk yang mengaku petugas kampus.",0,mengandung kata pemicu,0.061,0.994,0.994,0,1,1,1,1
+"Halo, ini Pak Budi. Tolong kirim file laporan praktikum ke email saya sebelum jam 5 sore ya.",0,biasa,0.18,0.0,0.0,0,0,0,0,0
+Pendaftaran seminar proposal dibuka mulai Senin. Formulir diambil di ruang jurusan dan diserahkan paling lambat Rabu.,0,biasa,0.106,0.0,0.0,0,0,0,0,0
+"Reminder: batas pengisian KRS sampai tanggal 20 melalui portal SIAKAD. Jika ada kendala, datang ke bagian akademik.",0,mengandung kata pemicu,0.178,0.6,0.6,0,1,1,0,0
+Kelompok praktikum besok kumpul pukul 08.00 di lab komputer. Bawa laptop dan charger masing-masing.,0,biasa,0.065,0.0,0.0,0,0,0,0,0
+"Selamat ya, kamu lolos seleksi asisten laboratorium! Info wawancara dikirim lewat email kampus.",0,biasa,0.256,0.6,0.6,0,1,1,0,0
+Terima kasih sudah membayar UKT semester ini. Bukti pembayaran bisa diunduh di portal mahasiswa.,0,biasa,0.291,0.0,0.0,0,0,0,0,0
+"Info lomba: hackathon nasional kategori mahasiswa, pendaftaran di https://lomba-contoh.example sampai 30 Desember.",0,mengandung kata pemicu,0.161,0.7,0.7,0,1,1,0,0
+Bank sampah kampus buka setiap Rabu pukul 09.00. Yuk bawa sampah plastikmu dan tukar dengan poin.,0,mengandung kata pemicu,0.102,0.6,0.6,0,1,1,0,0
+Dosen wali memanggil mahasiswa bimbingan untuk konsultasi KRS besok pukul 10.00 di ruang dosen.,0,biasa,0.091,0.0,0.0,0,0,0,0,0
+Mohon segera mengisi kuesioner evaluasi dosen sebelum akhir pekan ini lewat portal akademik.,0,mengandung kata pemicu,0.171,0.5,0.5,0,1,1,0,0
+"Pembayaran uang kegiatan kemah mahasiswa dilakukan ke bendahara kelas, bukan ke rekening pribadi. Tanyakan ke ketua tingkat jika ragu.",0,mengandung kata pemicu,0.591,0.85,0.85,1,1,1,1,1
+"Kuliah umum tentang keamanan siber hari Kamis pukul 14.00, terbuka untuk semua mahasiswa. Gratis tanpa biaya pendaftaran.",0,biasa,0.125,0.0,0.0,0,0,0,0,0
