@@ -44,7 +44,76 @@ app.py                                aplikasi Streamlit
 requirements.txt
 ```
 
-## Cara menjalankan (Windows PowerShell)
+## Cara Menjalankan
+
+### Yang dibutuhkan
+- **Python 3.13** (cek dengan `python --version`). Unduh di https://www.python.org/downloads/ dan centang **"Add python.exe to PATH"** saat memasang.
+- **Git** (opsional). Kalau tidak mau memakai Git, gunakan cara unduh ZIP di langkah 1.
+
+### Langkah 1. Unduh proyek
+**Cara A (pakai Git):**
+```
+git clone https://github.com/prasetfarrel77/klasifikasi-pesan-penipuan.git
+cd klasifikasi-pesan-penipuan
+```
+**Cara B (tanpa Git):** buka halaman repositori di GitHub, klik tombol hijau **Code**, pilih **Download ZIP**, lalu ekstrak. Buka folder hasil ekstraknya (yang berisi `app.py` dan `train.py`).
+
+### Langkah 2. Buka terminal di folder proyek
+Di Windows: buka folder proyek di File Explorer, klik kolom alamat, ketik `powershell`, lalu tekan Enter. Atau klik kanan di dalam folder lalu pilih **Open in Terminal**.
+
+### Langkah 3. Buat lingkungan virtual dan pasang library
+**Windows (PowerShell):**
+```
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+```
+Kalau muncul pesan bahwa skrip tidak boleh dijalankan, ketik dulu `Set-ExecutionPolicy -Scope Process RemoteSigned`, lalu ulangi `.venv\Scripts\activate`.
+
+**Linux atau macOS:**
+```
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+Library harus berversi sama dengan `requirements.txt` (terutama `scikit-learn==1.10.0`) agar file model di `models/` dapat dimuat.
+
+### Langkah 4A. Jalankan aplikasi saja (paling cepat)
+Model terlatih sudah ada di folder `models/`, jadi tidak perlu melatih ulang:
+```
+python -m streamlit run app.py
+```
+Browser akan terbuka di `http://localhost:8501`. Kalau tidak, buka alamat itu secara manual. Lalu:
+1. Pilih salah satu contoh pesan (misalnya "Akun diblokir + OTP"), atau tempel pesanmu sendiri.
+2. Centang atau hilangkan centang "Pengirim bukan kontak yang saya kenal".
+3. Klik **Analisis pesan**.
+4. Hasilnya berupa tingkat bahaya, saran tindakan, probabilitas model, Certainty Factor gabungan, dan aturan yang terpicu.
+
+Untuk menghentikan aplikasi, tekan **Ctrl + C** di terminal.
+
+### Langkah 4B. Ulangi eksperimen (opsional)
+Jalankan dari folder proyek, berurutan:
+```
+python train.py               # latih dan evaluasi AdaBoost dan SGD Classifier (hasil di reports/)
+python evaluasi_akademik.py   # uji pada 40 pesan akademik: model saja, aturan saja, gabungan
+python rules.py               # demo aturan dan Certainty Factor pada beberapa contoh
+python uji_batas_fitur.py     # bandingkan kedua model pada batas fitur TF-IDF yang sama
+```
+`train.py` membutuhkan file `data/dataset_sms_indonesia_anonim.xlsx`. [Pilih salah satu sesuai keputusanmu: *(a)* file itu sudah disertakan di folder `data/`; atau *(b)* dataset publik tidak dibagikan ulang di repositori ini, unduh sendiri dari Kaggle (lihat bagian Dataset), bersihkan dan anonimkan, lalu simpan sebagai `data/dataset_sms_indonesia_anonim.xlsx` dengan sheet bernama `data` dan kolom `teks` dan `label_penipuan`.]
+
+### Masalah yang sering muncul
+| Pesan atau gejala | Penyebab dan solusi |
+|---|---|
+| `streamlit` is not recognized | Jangan ketik `streamlit` langsung. Pakai `python -m streamlit run app.py` |
+| `No module named ...` | Lingkungan virtual belum aktif atau library belum terpasang. Ulangi langkah 3 |
+| Model tidak bisa dimuat | Versi scikit-learn berbeda. Pasang ulang dengan `pip install -r requirements.txt` |
+| Halaman tidak terbuka | Buka `http://localhost:8501` manual, atau jalankan di port lain: `python -m streamlit run app.py --server.port 8502` |
+| Banyak peringatan "missing ScriptRunContext" | Aplikasi dijalankan dengan `python app.py`. Gunakan `python -m streamlit run app.py` |
+
+## Pernyataan Penggunaan AI
+
+Proyek ini dikerjakan dengan bantuan alat AI generatif, yaitu Claude (Anthropic)  dan ChatGPT (OpenAI), sesuai ketentuan dosen pengampu. AI dipakai untuk  menyusun draf teks penjelasan berdasarkan Arahan dari Penyusun, mengusulkan eksperimen tambahan tentang batas fitur TF-IDF (uji_batas_fitur.py, yang dijalankan sendiri oleh penulis), membuat diagram dan gambar hasil dari angka penulis, membantu memberi saran untuk poster dan slide, serta memeriksa kecocokan angka di naskah dengan repositori dan membantu menulis atau memperbaiki bagian kode, Pemilihan topik, pengumpulan dan anonimisasi data, penyusunan 40 pesan uji akademik, penentuan delapan aturan dan nilai CF, serta seluruh eksperimen dikerjakan sendiri oleh penulis, yang telah meninjau dan memverifikasi seluruh keluaran AI dan bertanggung jawab penuh atas isi proyek ini
+
 
 ```
 python -m venv .venv
